@@ -2,6 +2,8 @@
 
 Un curso para pasar de cero a una **ilustración propia terminada**: un personaje inventado por ti, vestido, sombreado y dentro de una escena sencilla.
 
+**[Ver el curso en la web](https://legreenside.github.io/aprender-a-dibujar/)**
+
 **Empieza hoy por el [dibujo inicial](semanas/semana-01.md).** Es una hora, y es el único dibujo que no podrás repetir más adelante.
 
 ## Cómo funciona

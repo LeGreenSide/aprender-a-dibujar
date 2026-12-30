@@ -4,6 +4,8 @@ Para marcar un día, abre este archivo en GitHub, pulsa el lápiz de edición y 
 
 ## Fotos
 
+> Este repositorio es público: cualquiera podrá ver las fotos que subas. Si prefieres que sean privadas, guárdalas solo en tu computador.
+
 Guarda las fotos en esta carpeta con **Add file → Upload files**. Usa nombres como `s01-d1-dibujo-inicial.jpg`. Haz la foto desde arriba, con luz natural.
 
 ## Controles
